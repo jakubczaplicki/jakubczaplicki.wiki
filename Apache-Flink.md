@@ -1,6 +1,3 @@
-
-[[https://i.imgur.com/fffm71A.png]]
-
 # Learning Resources
 
 * [Official documentation](https://beam.apache.org/documentation/runners/flink/)
@@ -66,3 +63,7 @@ The test code works when we run the beam with LOOPBACK option (see: https://beam
 # Useful links:
 
 * https://stackoverflow.com/questions/57851158/how-do-i-run-beam-python-pipelines-using-flink-deployed-on-kubernetes/62881644#62881644
+
+# Beam on Flink
+
+[[https://i.imgur.com/fffm71A.png]]
