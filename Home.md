@@ -3,7 +3,8 @@
 * [[Apache Flink]]
 * [[Kafka]]
   * [[Kafka on Kubernetes]]
-  *  [[Kafka - accessing from Python]]
+  * [[Kafka - accessing from Python]]
+  * [[KRaft]]
 * [[Oracle Streaming]]
 * Streaming theory
     * [Streaming 101: The world beyond batch](https://www.oreilly.com/radar/the-world-beyond-batch-streaming-101/)
