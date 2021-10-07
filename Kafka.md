@@ -57,4 +57,7 @@ This is not an exhaustive list. (see: [How to install connector plugins in Kafka
 
 * [Example of Kafka Connect deployment](http://www.igfasouza.com/blog/kafka-connect/) 
 
-[[Kafka on Kubernetes]]
+
+# [[Kafka on Kubernetes]]
+
+# [[Kafka - accessing from Python]]
