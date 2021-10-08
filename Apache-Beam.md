@@ -12,8 +12,7 @@ Introduction videos:
 So far Beam is nothing more than a troublemaker:
 * As of Sep 2021 Apache Beam Python library is not compatible with Python 3.9: [The Python SDK supports Python 3.6, 3.7, and 3.8.](https://beam.apache.org/get-started/quickstart-py/) 
 * its portable runnners (e.g. SparkRunner) are not handling streaming
-* it seems that Beam + kafka requires some magic to run in Docker container
-* The PoC worked fine as it was using Google PubSub with DirectRunner (aka running tasks on the same machine as Beam itself - IIUC), but it seems to be annoyingly difficult to run it on anything else (in docker)
+* it seems that Python Beam + Flink + Kafka can only work in VMs (not in Kubernetes)
 * [BEAM's Jira Kanban](https://issues.apache.org/jira/secure/RapidBoard.jspa?rapidView=325&projectKey=BEAM&view=detail) shows quite a few Beam+Kafka related issues
 
 Apache Beam Alternatives & Comparisons
