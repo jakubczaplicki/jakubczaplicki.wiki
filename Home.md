@@ -4,6 +4,7 @@
 * [[Kafka]]
   * [[Kafka on Kubernetes]]
   * [[Kafka - accessing from Python]]
+  * [[Kafdrop]]
   * [[KRaft]]
 * [[Oracle Streaming]]
 
