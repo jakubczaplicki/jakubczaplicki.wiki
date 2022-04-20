@@ -6,6 +6,7 @@
   * [[Kafka - accessing from Python]]
   * [[KRaft]]
 * [[Oracle Streaming]]
+
 * Streaming theory
     * [Streaming 101: The world beyond batch](https://www.oreilly.com/radar/the-world-beyond-batch-streaming-101/)
     * [Streaming 102: The world beyond batch](https://www.oreilly.com/radar/the-world-beyond-batch-streaming-102/)
@@ -15,3 +16,5 @@
 Stream Processing on Large Clusters](https://people.csail.mit.edu/matei/papers/2012/hotcloud_spark_streaming.pdf)
 
 
+* Databases
+  * [[Best Practices for InnoDB Tables]]
